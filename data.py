@@ -1,0 +1,10 @@
+graph = {}
+graph["you"] = ["bob","clair","alice"]
+graph["bob"] = ["anju","peggy"]
+graph["clair"] = ["thom","jonny"]
+graph["alice"]=["peggy"]
+graph["anju"]=[]
+graph["peggy"]=[]
+graph["thom"]=[]
+graph["jonny"]=[]
+graph["peggy"]=[]
